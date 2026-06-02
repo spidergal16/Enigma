@@ -7,5 +7,13 @@ PlugBoard::PlugBoard(const std::map<char, char>& inputWiring)
 
 char PlugBoard::getEncryptedLetter(char inputLetter) const
 {
-    return this->m_wiredLetters.at(inputLetter);
+    char encryptedLetter = inputLetter;
+
+    // Check if the input letter is connected to another letter in the plug board.
+    if (this->m_wiredLetters.find(inputLetter) != this->m_wiredLetters.end())
+    {
+        encryptedLetter = this->m_wiredLetters.at(inputLetter);
+    }
+
+    return encryptedLetter;
 }
