@@ -16,7 +16,10 @@ private:
 
 
 public:
+	// C'tor:
 	Enigma(const std::vector<int>& rotorTypes, const std::map<char, char>& plugBoardWiring);
+
+	// Methods:
 	char getEncryptedLetter(char inputLetter) const override;
 
 };
