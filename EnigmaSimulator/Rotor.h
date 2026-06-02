@@ -1,17 +1,23 @@
 #pragma once
 
+#include "Constants.h"
 #include <map>
 
 class Rotor
 {
 private:
+	// Fields:
 	int m_currentIndex;
 	std::map<char, char> m_wiredLetters;
 
+	void initializeRotorTypes(int rotorType);
+
 public:
+	// C'tors:
 	Rotor(int rotorType);
 	Rotor(int rotorType, int startingIndex);
-	Rotor(int rotortype, int startingIndex, std::map<char, char> lettersLayout);
+
+	// Methods:
 	void makeRotation();
 	char getEncryptedLetter(char inputChar) const;
 
