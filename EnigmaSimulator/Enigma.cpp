@@ -7,5 +7,8 @@ Enigma::Enigma(const std::vector<int>& rotorTypes, const std::map<char, char>& p
 		this->m_rotors.emplace_back(Rotor(*it));
 	}
 
-	this->m_plugBoard = PlugBoard(plugBoardWiring);
+	if (!plugBoardWiring.empty())
+	{
+		this->m_plugBoard = PlugBoard(plugBoardWiring);
+	}	
 }
