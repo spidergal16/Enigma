@@ -3,13 +3,14 @@
 #include "Constants.h"
 #include "IEncryptComponent.h"
 #include <map>
+#include <string>
 
 class Rotor : IEncryptComponent
 {
 private:
 	// Fields:
 	int m_currentIndex;
-	std::map<char, char> m_wiredLetters;
+	std::string encryptedLayout;
 
 	void initializeRotorTypes(int rotorType);
 

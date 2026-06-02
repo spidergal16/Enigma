@@ -15,10 +15,10 @@ int main()
 	std::string encryptedMessage;
 
 	std::map<char, char> plugBoardWiring;
-	plugBoardWiring.emplace(std::pair<char, char>('a', 'k'));
-	plugBoardWiring.emplace(std::pair<char, char>('c', 'e'));
-	plugBoardWiring.emplace(std::pair<char, char>('d', 'u'));
-	plugBoardWiring.emplace(std::pair<char, char>('m', 'p'));
+	plugBoardWiring.emplace(std::pair<char, char>('A', 'K'));
+	plugBoardWiring.emplace(std::pair<char, char>('C', 'E'));
+	plugBoardWiring.emplace(std::pair<char, char>('D', 'U'));
+	plugBoardWiring.emplace(std::pair<char, char>('M', 'P'));
 
 	GUI::printWelcomeMessage();
 
