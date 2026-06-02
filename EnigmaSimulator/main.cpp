@@ -33,15 +33,29 @@ int main()
 		types.emplace_back(currType);
 	}
 
+	for (i = 0; i < types.size(); i++)
+	{
+		std::cout << types.at(i) << std::endl;
+	}
+
 	Enigma enigmaMachine = Enigma(types, plugBoardWiring);
 
 	std::cout << "Please enter the message you wish to encrypt:" << std::endl;
-	
-	std::cin >> inputMessage;
+		
+	std::getline(std::cin >> std::ws, inputMessage);
+	std::cout << inputMessage << std::endl;
 
 	for (auto it = inputMessage.begin(); it != inputMessage.end(); ++it)
 	{
-		encryptedMessage += enigmaMachine.getEncryptedLetter(*it);
+		if (isalpha(*it))
+		{
+			encryptedMessage += enigmaMachine.getEncryptedLetter(std::toupper(*it));
+		}
+		
+		else
+		{
+			encryptedMessage += *it;
+		}
 	}
 
 	std::cout << std::endl << "The encrypted message is:" << std::endl;

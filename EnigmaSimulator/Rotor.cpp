@@ -23,7 +23,7 @@ bool Rotor::makeRotation()
 char Rotor::getEncryptedLetter(char inputChar) const
 {
 	std::string alphabet = ALPHABET;
-	return this->encryptedLayout.at(alphabet.find(std::toupper(inputChar)));
+	return this->encryptedLayout.at(alphabet.find(inputChar));
 }
 
 void Rotor::initializeRotorTypes(int rotorType)
