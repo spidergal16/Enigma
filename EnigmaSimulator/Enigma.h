@@ -7,7 +7,7 @@
 
 #include <vector>
 
-class Enigma : IEncryptComponent
+class Enigma
 {
 private:
 	// Fields:
@@ -20,6 +20,6 @@ public:
 	Enigma(const std::vector<int>& rotorTypes, const std::map<char, char>& plugBoardWiring);
 
 	// Methods:
-	char getEncryptedLetter(char inputLetter) const override;
+	char getEncryptedLetter(char inputLetter);
 
 };

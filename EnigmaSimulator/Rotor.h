@@ -19,7 +19,7 @@ public:
 	Rotor(int rotorType, int startingIndex);
 
 	// Methods:
-	void makeRotation();
+	bool makeRotation();
 	char getEncryptedLetter(char inputChar) const override;
 
 };
