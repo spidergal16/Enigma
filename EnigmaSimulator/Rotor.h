@@ -1,9 +1,10 @@
 #pragma once
 
 #include "Constants.h"
+#include "IEncryptComponent.h"
 #include <map>
 
-class Rotor
+class Rotor : IEncryptComponent
 {
 private:
 	// Fields:
@@ -19,6 +20,6 @@ public:
 
 	// Methods:
 	void makeRotation();
-	char getEncryptedLetter(char inputChar) const;
+	char getEncryptedLetter(char inputChar) const override;
 
 };
